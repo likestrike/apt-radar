@@ -1,11 +1,11 @@
 [
   {
-    "articleNo": "2662896654",
-    "complexName": "한신월드",
+    "articleNo": "2664185808",
+    "complexName": "보람그린",
     "scope": "노원구",
     "price": 500000000,
     "area": 84.0,
-    "sourceUrl": "https://new.land.naver.com/complexes/119470",
+    "sourceUrl": "https://new.land.naver.com/complexes/11227",
     "score": 125,
     "reasons": [
       "7호선 직결·강남구청역 환승 0~1회",
@@ -15,78 +15,17 @@
     ]
   },
   {
-    "articleNo": "2663681445",
-    "complexName": "한신월드",
-    "scope": "노원구",
-    "price": 500000000,
-    "area": 84.0,
-    "sourceUrl": "https://new.land.naver.com/complexes/119470",
-    "score": 125,
-    "reasons": [
-      "7호선 직결·강남구청역 환승 0~1회",
-      "안전권 가격(5.5억 이하)",
-      "84㎡",
-      "신규"
-    ]
-  },
-  {
-    "articleNo": "2662698573",
-    "complexName": "삼성씨티빌",
-    "scope": "노원구",
-    "price": 550000000,
-    "area": 84.0,
-    "sourceUrl": "https://new.land.naver.com/complexes/26630",
-    "score": 125,
-    "reasons": [
-      "7호선 직결·강남구청역 환승 0~1회",
-      "안전권 가격(5.5억 이하)",
-      "84㎡",
-      "신규"
-    ]
-  },
-  {
-    "articleNo": "2663299277",
-    "complexName": "면목진로",
+    "articleNo": "2664436589",
+    "complexName": "성도아트빌",
     "scope": "중랑구",
-    "price": 450000000,
-    "area": 82.0,
-    "sourceUrl": "https://new.land.naver.com/complexes/8825",
+    "price": 520000000,
+    "area": 83.0,
+    "sourceUrl": "https://new.land.naver.com/complexes/102913",
     "score": 125,
     "reasons": [
       "7호선 직결·강남구청역 환승 0회",
       "안전권 가격(5.5억 이하)",
       "84㎡",
-      "신규"
-    ]
-  },
-  {
-    "articleNo": "2663927231",
-    "complexName": "미영리치타운",
-    "scope": "중랑구",
-    "price": 550000000,
-    "area": 84.0,
-    "sourceUrl": "https://new.land.naver.com/complexes/100516",
-    "score": 125,
-    "reasons": [
-      "7호선 직결·강남구청역 환승 0회",
-      "안전권 가격(5.5억 이하)",
-      "84㎡",
-      "신규"
-    ]
-  },
-  {
-    "articleNo": "2663610866",
-    "complexName": "동아불암",
-    "scope": "노원구",
-    "price": 550000000,
-    "area": 59.0,
-    "sourceUrl": "https://new.land.naver.com/complexes/1101",
-    "score": 120,
-    "reasons": [
-      "7호선 직결·강남구청역 환승 0~1회",
-      "안전권 가격(5.5억 이하)",
-      "59㎡",
-      "대단지 673세대",
       "신규"
     ]
   },
@@ -120,12 +59,28 @@
     ]
   },
   {
-    "articleNo": "2661267883",
-    "complexName": "보람그린",
+    "articleNo": "2664508752",
+    "complexName": "불암현대",
     "scope": "노원구",
     "price": 500000000,
-    "area": 84.0,
-    "sourceUrl": "https://new.land.naver.com/complexes/11227",
+    "area": 59.0,
+    "sourceUrl": "https://new.land.naver.com/complexes/1103",
+    "score": 120,
+    "reasons": [
+      "7호선 직결·강남구청역 환승 0~1회",
+      "안전권 가격(5.5억 이하)",
+      "59㎡",
+      "대단지 826세대",
+      "신규"
+    ]
+  },
+  {
+    "articleNo": "2662495975",
+    "complexName": "상계현대1차",
+    "scope": "노원구",
+    "price": 550000000,
+    "area": 83.0,
+    "sourceUrl": "https://new.land.naver.com/complexes/211",
     "score": 120,
     "reasons": [
       "7호선 직결·강남구청역 환승 0~1회",
@@ -134,12 +89,55 @@
     ]
   },
   {
-    "articleNo": "2658002240",
-    "complexName": "보람그린",
+    "articleNo": "2661717241",
+    "complexName": "상계현대1차",
     "scope": "노원구",
-    "price": 500000000,
-    "area": 84.0,
-    "sourceUrl": "https://new.land.naver.com/complexes/11227",
+    "price": 550000000,
+    "area": 83.0,
+    "sourceUrl": "https://new.land.naver.com/complexes/211",
+    "score": 120,
+    "reasons": [
+      "7호선 직결·강남구청역 환승 0~1회",
+      "안전권 가격(5.5억 이하)",
+      "84㎡"
+    ]
+  },
+  {
+    "articleNo": "2662508397",
+    "complexName": "희락",
+    "scope": "노원구",
+    "price": 375000000,
+    "area": 59.0,
+    "sourceUrl": "https://new.land.naver.com/complexes/3251",
+    "score": 120,
+    "reasons": [
+      "7호선 직결·강남구청역 환승 0~1회",
+      "안전권 가격(5.5억 이하)",
+      "59㎡",
+      "가격 인하"
+    ]
+  },
+  {
+    "articleNo": "2659880810",
+    "complexName": "월계극동",
+    "scope": "노원구",
+    "price": 540000000,
+    "area": 80.0,
+    "sourceUrl": "https://new.land.naver.com/complexes/216",
+    "score": 120,
+    "reasons": [
+      "7호선 직결·강남구청역 환승 0~1회",
+      "안전권 가격(5.5억 이하)",
+      "84㎡"
+    ]
+  },
+  {
+    "articleNo": "2659406470",
+    "complexName": "월계극동",
+    "scope": "노원구",
+    "price": 550000000,
+    "area": 80.0,
+    "sourceUrl": "https://new.land.naver.com/complexes/216",
     "score": 120,
     "reasons": [
       "7호선 직결·강남구청역 환승 0~1회",
