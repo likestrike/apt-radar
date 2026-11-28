@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T21:15:11.689238+09:00",
+  "updated_at": "2026-11-28T19:58:00.735534+09:00",
   "collected_scopes": [
     "남양주기타",
     "노원구",
@@ -12,8 +12,8 @@
   "stale": false,
   "lh_failed": false,
   "counts": {
-    "new": 551,
-    "price_changed": 41,
+    "new": 123,
+    "price_changed": 5,
     "lh": 0
   }
 }
